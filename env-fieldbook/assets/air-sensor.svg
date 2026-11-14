@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+  <path fill="#e9eee1" d="M0 0h560v260H0z"/><path d="M30 215H530M30 43h500" stroke="#b7c4ac"/>
+  <path d="M58 133h88m-23-10 23 10-23 10" stroke="#52765f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="157" y="82" width="202" height="100" rx="7" fill="#f7f4e8" stroke="#3d6350" stroke-width="2"/>
+  <path d="M176 133h163" stroke="#b76038" stroke-width="3"/>
+  <path d="m250 131 66-30m-55 33 62 21" stroke="#b76038" stroke-dasharray="6 4" stroke-width="2"/>
+  <g fill="#648d7b"><circle cx="214" cy="113" r="5"/><circle cx="258" cy="134" r="7"/><circle cx="281" cy="110" r="3"/><circle cx="230" cy="151" r="4"/></g>
+  <path d="M426 93c-15 19-22 29-22 38a22 22 0 0 0 44 0c0-9-7-19-22-38z" fill="#adc8c9" stroke="#527687" stroke-width="2"/>
+  <path d="M452 155c17 0 25 11 33 6 13-8 17-11 28-7" stroke="#527687" stroke-width="2"/>
+  <text x="33" y="32" fill="#45614e" font-family="monospace" font-size="13" letter-spacing="2">AIR / OPTICAL SCATTERING</text>
+</svg>

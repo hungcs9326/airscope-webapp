@@ -1,0 +1,34 @@
+<main id="main">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> 野外筆記 ／ FIELD BOOK</p>
+      <h1 id="hero-title">看懂數字<br>背後的條件<span class="accent">。</span></h1>
+      <p class="hero-deck">從一顆懸浮微粒、一場雨，到一杯原水。把環工概念整理成有情境、有算例、查得到出處的現場筆記。</p>
+      <a class="button" href="#notes">打開筆記目錄 <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="hero-plate">
+      <img src="assets/field-map.svg" width="640" height="440" alt="環境剖面示意：屋頂接到降雨，雨水沿坡面流向地勢較低處">
+      <figcaption><span>FIG. 01</span> 環境觀測剖面 <span>示意圖</span></figcaption>
+    </figure>
+  </section>
+  <section class="catalog" id="notes" aria-labelledby="catalog-title" data-directory>
+    <div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE INDEX</p><h2 id="catalog-title">現場筆記</h2></div><p>每篇用一個現場問題，練習一次有根據的判斷。</p></div>
+      <div class="directory-tools" data-filters hidden>
+        <div class="filter-group" role="group" aria-label="筆記分類">$filters</div>
+        <label class="search-box"><span class="sr-only">搜尋筆記</span><svg viewBox="0 0 24 24" fill="none" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.3" stroke="currentColor" stroke-width="1.9"/><path d="m15.3 15.3 4.3 4.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><input type="search" placeholder="搜尋 PM2.5、雨量、濁度…" data-search-input></label>
+      </div>
+      <p class="results-caption" data-result-count aria-live="polite">共 $count 篇筆記</p>
+      <div class="note-grid">$cards</div>
+      <div class="empty-state" data-empty hidden><p>找不到符合的筆記。試試其他關鍵字或分類。</p><button type="button" class="secondary-button" data-reset>清除篩選</button></div>
+    </div>
+  </section>
+  <section class="wrap method" id="method" aria-labelledby="method-title">
+    <div><p class="eyebrow">02 / READING GUIDE</p><h2 id="method-title">從觀察到判斷</h2></div>
+    <ol class="method-steps">
+      <li><span>01</span><strong>看條件</strong><p>先分清楚量測的是什麼，以及資料來自哪裡。</p></li>
+      <li><span>02</span><strong>算一次</strong><p>用教學示例試算，檢查單位和假設是否一致。</p></li>
+      <li><span>03</span><strong>回原文</strong><p>自我檢查後打開來源，核對結論適用的範圍。</p></li>
+    </ol>
+  </section>
+</main>

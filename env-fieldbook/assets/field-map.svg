@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" fill="none">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#dfe3d1" stroke-width="1"/></pattern>
+    <pattern id="soil" width="21" height="17" patternUnits="userSpaceOnUse"><path d="M2 13h4m7-8h5" stroke="#a0ad8b" stroke-width="1.1" opacity=".7"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#507994"/></marker>
+  </defs>
+  <path fill="#eef0df" d="M0 0h640v440H0z"/>
+  <path fill="url(#grid)" d="M0 0h640v440H0z"/>
+  <rect x="26" y="25" width="588" height="390" stroke="#a6b39b"/>
+  <g stroke="#bdc9ad" stroke-width="1.2" opacity=".85"><path d="M28 213c116 0 113-85 220-95s146 61 222 29 82-57 143-59"/><path d="M28 232c119-4 134-76 224-92 94-17 148 59 220 26s101-59 141-60"/><path d="M28 249c111-3 144-65 224-86 91-23 150 57 220 24 67-32 99-55 141-59"/></g>
+  <path d="M27 290c79-7 130-51 212-37 57 10 82 55 148 65 77 12 142-11 226-8v105H27z" fill="#c5d3af"/>
+  <path d="M27 313c79-10 130-43 212-31 67 10 92 52 162 60 92 10 142-12 212-4v77H27z" fill="#dbe2c0"/>
+  <path d="M27 313c79-10 130-43 212-31 67 10 92 52 162 60 92 10 142-12 212-4v77H27z" fill="url(#soil)"/>
+  <path d="M399 318c79 5 135-16 214-8v34c-76-8-133 9-192 2-21-3-25-15-22-28z" fill="#96b5ba"/>
+  <path d="M426 333c60 5 119-14 171-8" stroke="#e9f0e6" stroke-width="2" stroke-dasharray="12 6"/>
+  <path d="M27 290c79-7 130-51 212-37 57 10 82 55 148 65 77 12 142-11 226-8" stroke="#567250" stroke-width="2.2"/>
+  <g stroke="#294e3f" stroke-linejoin="round" stroke-width="2"><path d="M132 262v-47l64-37v75" fill="#f7f3dc"/><path d="M196 178l50 42v36l-50-3z" fill="#b0bf9d"/><path d="m122 218 73-44 60 44-10 10-51-40-65 39z" fill="#d18b61"/><path d="M148 227v27l17-5v-29z" fill="#b2c7bb"/><path d="M181 248v-32l10-6v36"/><path d="M213 224l15 12v15l-15-11z" fill="#e9e8cc"/></g>
+  <g stroke="#507994" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"><path d="M122 124l-8 55"/><path d="M158 121l-9 62"/><path d="M194 120l-5 43"/><path d="M227 124l-8 49"/><path d="M251 246c46 11 65 58 129 74"/><path d="M322 313l12 43"/></g>
+  <path d="M102 116c-15 0-18-21-4-28 6-3 12-2 16 0 3-18 26-24 40-9 12-15 37-10 40 5 17-7 37 4 34 18-2 10-10 14-21 14z" fill="#eff4e9" stroke="#507994" stroke-width="2"/>
+  <g stroke="#335846" stroke-width="2" stroke-linecap="round"><path d="M549 306v-50m-14 50h28"/><rect x="527" y="229" width="44" height="28" rx="2" fill="#f1edda"/><path d="M534 237h30m-30 6h30m-30 6h30"/><path d="M478 311l-8-17m8 17 10-15m-44 19-9-15m9 15 9-12"/></g>
+  <g fill="#a33d24" stroke="#f6f3e9" stroke-width="2"><circle cx="83" cy="96" r="6"/><circle cx="319" cy="290" r="6"/><circle cx="549" cy="220" r="6"/></g>
+  <g font-family="monospace" font-weight="bold" font-size="13" letter-spacing="1.2" fill="#395445"><text x="43" y="52">FIG. 01 / FIELD TRANSECT</text><text x="53" y="78">01</text><text x="299" y="275">02</text><text x="532" y="206">03</text><text x="43" y="397">SCHEMATIC</text></g>
+  <g stroke="#66806b" stroke-width="1.5"><path d="M566 53v43m-21-21h42"/><circle cx="566" cy="75" r="14"/><path d="m566 59 4 16-4-3-4 3z" fill="#66806b"/><path d="M487 383h99m-99-5v10m49-10v10m50-10v10"/></g>
+</svg>

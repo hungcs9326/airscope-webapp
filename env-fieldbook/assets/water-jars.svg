@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+  <path fill="#f0eadc" d="M0 0h560v260H0z"/><path d="M30 215H530M30 43h500" stroke="#cfc4ad"/>
+  <g stroke="#78684a" stroke-width="2"><path d="M114 103h87l-9 92h-69z" fill="#dfcaa0"/><path d="M236 103h87l-9 92h-69z" fill="#f5edda"/><path d="M359 103h87l-9 92h-69z" fill="#ecdbb8"/></g>
+  <path d="M125 170h65l-2 22h-61zm122 7h64l-2 15h-60zm123-9h65l-2 24h-61z" fill="#b38a59" opacity=".65"/>
+  <path d="M135 131h17m-17 13h13m109-13h17m-17 13h13m110-13h17m-17 13h13" stroke="#8d7855" stroke-width="2"/>
+  <g font-family="monospace" font-weight="bold" font-size="13" fill="#6c583a"><text x="33" y="32" letter-spacing="2">WATER / COMPARABLE JARS</text><text x="151" y="87">A</text><text x="274" y="87">B</text><text x="398" y="87">C</text></g>
+</svg>

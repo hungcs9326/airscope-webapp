@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- 此頁由 scripts/build.py 生成；修改內容請編輯 content/notes/。 -->
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="下雨後數字翻倍，真的是污染增加嗎？用濕度與同時段參考值，拆開兩種可能。">
+  <meta name="theme-color" content="#f6f3e9">
+  <title>高濕度下的 PM2.5 讀值｜環工現場簿</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a href="../../index.html" class="brand"><img src="../../assets/mark.svg" width="39" height="39" alt=""><span>環工現場簿<small>ENVIRONMENTAL FIELDNOTES</small></span></a>
+      <nav class="site-nav" aria-label="網站導覽">
+        <a href="../../index.html#notes">筆記目錄</a>
+        <a href="../../index.html#method">閱讀方式</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap note-main" id="main">
+  <nav class="crumbs" aria-label="麵包屑"><a href="../../index.html#notes">筆記目錄</a><span aria-hidden="true">/</span><span>空氣品質</span></nav>
+  <article>
+    <header class="note-hero">
+      <div><p class="eyebrow"><span class="dot"></span> FIELD NOTE 01 ／ 5 分鐘閱讀</p><h1>高濕度下的 PM2.5 讀值</h1><p class="hero-deck">下雨後數字翻倍，真的是污染增加嗎？用濕度與同時段參考值，拆開兩種可能。</p></div>
+      <figure class="note-plate"><img src="../../assets/air-sensor.svg" width="560" height="260" alt="光線被懸浮微粒散射，水分可能影響感測結果的示意"><figcaption>空氣品質 ／ 示意圖</figcaption></figure>
+    </header>
+    <div class="reading-layout">
+      <nav class="note-toc" aria-label="本篇目錄"><p class="eyebrow">本篇目錄</p><ol><li><a href="#question">現場問題</a></li><li><a href="#concepts">先懂這些觀念</a></li><li><a href="#steps">三步驟</a></li><li><a href="#example">教學案例</a></li><li><a href="#limits">適用限制</a></li><li><a href="#quiz">自我檢查</a></li><li><a href="#sources">資料來源</a></li></ol></nav>
+      <div class="note-body">
+        <section id="question" class="note-section"><h2><span>01</span> 現場問題</h2><p class="question-box">校園的光學感測器在起霧後讀值升高。要判斷污染是不是變嚴重，除了感測器數字，還需要看哪些資料？</p></section>
+        <section id="concepts" class="note-section"><h2><span>02</span> 先懂這些觀念</h2><div class="concept-grid"><div><h3>光學感測</h3><p>常見的光學 PM 感測器測量粒子散射的光，再估計質量濃度。粒徑、組成和水分都可能影響散射。</p></div><div><h3>相對濕度（RH）</h3><p>空氣含水狀態的一個指標。高濕度可能使部分吸濕粒子變大，也可能增加水滴干擾，讓某些光學感測器估計偏高。</p></div><div><h3>共置比較</h3><p>把感測器與參考儀器放在接近的位置、同時量測，較能分辨儀器差異與地點差異。</p></div></div></section>
+        <section id="steps" class="note-section"><h2><span>03</span> 三步驟</h2><ol class="protocol"><li>把 PM2.5、濕度、起霧或降雨時間放在同一條時間軸上，記下單位與平均時間。</li><li>比對同地點、同時段、同平均時間的參考資料。若只有附近測站，先註明比對地點不同。</li><li>寫出兩種可能：真實濃度變化，或感測器受到干擾。證據不足時，保留不確定性。</li></ol></section>
+        <section id="example" class="note-section"><h2><span>04</span> 教學案例</h2><h3>兩組讀值放在一起看</h3><p>假設下表的兩台儀器已經共置，數字均為同一時段的一小時平均。這是教學示例，不是校園實測。</p><div class="table-scroll" tabindex="0" aria-label="教學示例數字表格"><table><caption>教學示例 · 非實測資料</caption><thead><tr><th scope="col">時段</th><th scope="col">相對濕度（%）</th><th scope="col">光學感測器（µg/m³）</th><th scope="col">參考儀器（µg/m³）</th></tr></thead><tbody><tr><td>14:00–15:00</td><td>60</td><td>12</td><td>13</td></tr><tr><td>15:00–16:00</td><td>91</td><td>24</td><td>14</td></tr></tbody></table></div><p class="takeaway"><strong>從表格看到什麼：</strong>兩台儀器都略有變化，但光學讀值增幅更大。值得再檢查高濕度干擾，不能把光學數字翻倍直接說成污染翻倍。</p></section>
+        <section id="limits" class="note-section"><h2><span>05</span> 適用限制</h2><div class="limits"><ul><li>不同機型的濕度反應不一定相同，不用單一濕度值作所有儀器的校正門檻。</li><li>兩筆教學數字無法判定因果，也不足以建立校正式。</li></ul></div></section>
+        <section id="quiz" class="note-section"><h2><span>06</span> 自我檢查</h2><p>只有光學感測器與濕度的一小時資料，可以直接判定污染翻倍嗎？</p><details><summary>展開參考解答</summary><p>不能。應先對齊資料時間與單位，參考共置量測或其他可核對資料，並把濕度干擾列為可能原因之一。</p></details></section>
+        <section id="sources" class="note-section"><h2><span>07</span> 資料來源</h2><ul class="sources"><li><a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1017AWL.TXT">U.S. EPA｜The Enhanced Air Sensor Guidebook（2022） ↗</a><span>第 3 章：光學懸浮微粒感測、共置與資料品質；第 3.7.2 節說明干擾及影響。</span></li></ul></section>
+        <a class="secondary-button" href="../../index.html#notes">← 回到筆記目錄</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><strong>環工現場簿</strong><p>先對齊條件，再解讀數字。</p></div>
+      <div class="footer-links"><a href="https://github.com/hungcs9326/airscope-webapp/tree/main/env-fieldbook">GitHub 原始碼 ↗</a><a href="https://github.com/hungcs9326/airscope-webapp/blob/main/env-fieldbook/AGENTS.md">AGENTS.md ↗</a></div>
+    </div>
+  </footer>
+</body>
+</html>

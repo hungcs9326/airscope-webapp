@@ -1,0 +1,11 @@
+<form class="rain-tool" data-rain-tool hidden>
+  <h3>試算這場雨</h3>
+  <p>改變任一條件，再算一次。收集比例由你假設。</p>
+  <div class="rain-inputs">
+    <label>屋頂面積（m²）<input name="area" type="number" min="0" max="1000000" step="any" value="120" required></label>
+    <label>累積雨量（mm）<input name="depth" type="number" min="0" max="10000" step="any" value="25" required></label>
+    <label>收集比例（0–1）<input name="ratio" type="number" min="0" max="1" step="any" value="0.75" required></label>
+  </div>
+  <button class="button" type="submit">計算公升數</button>
+  <output class="rain-result" aria-live="polite" data-rain-result>落在屋頂 3,000 L；估計可收集 2,250 L。</output>
+</form>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+  <path fill="#e6edf0" d="M0 0h560v260H0z"/><path d="M30 215H530M30 43h500" stroke="#bdcdd3"/>
+  <path d="M102 211v-58l89-53 93 53v58" fill="#faf7ed" stroke="#44646a" stroke-width="2"/>
+  <path d="m88 151 103-61 108 61-8 12-100-58-94 58z" fill="#c48465" stroke="#44646a" stroke-width="2"/>
+  <path d="M284 167h37v25h72" stroke="#426b81" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M385 173h87v37h-87z" fill="#adc6cd" stroke="#426b81" stroke-width="2"/><path d="M385 194h87" stroke="#426b81"/>
+  <g stroke="#638ba0" stroke-width="2" stroke-dasharray="6 4"><path d="M122 70l-10 48m39-55-8 36m48-41-6 28m43-21-7 37m46-34-8 50m50-44-12 63"/></g>
+  <text x="33" y="32" fill="#456574" font-family="monospace" font-size="13" letter-spacing="2">HYDROLOGY / ROOF CATCHMENT</text>
+</svg>

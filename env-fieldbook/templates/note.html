@@ -1,0 +1,22 @@
+<main class="wrap note-main" id="main">
+  <nav class="crumbs" aria-label="麵包屑"><a href="../../index.html#notes">筆記目錄</a><span aria-hidden="true">/</span><span>$category</span></nav>
+  <article>
+    <header class="note-hero">
+      <div><p class="eyebrow"><span class="dot"></span> FIELD NOTE $number ／ $minutes 分鐘閱讀</p><h1>$title</h1><p class="hero-deck">$summary</p></div>
+      <figure class="note-plate"><img src="../../assets/$illustration" width="560" height="260" alt="$alt"><figcaption>$category ／ 示意圖</figcaption></figure>
+    </header>
+    <div class="reading-layout">
+      <nav class="note-toc" aria-label="本篇目錄"><p class="eyebrow">本篇目錄</p>$toc</nav>
+      <div class="note-body">
+        <section id="question" class="note-section"><h2><span>01</span> 現場問題</h2><p class="question-box">$question</p></section>
+        <section id="concepts" class="note-section"><h2><span>02</span> 先懂這些觀念</h2><div class="concept-grid">$concepts</div></section>
+        <section id="steps" class="note-section"><h2><span>03</span> 三步驟</h2><ol class="protocol">$steps</ol></section>
+        <section id="example" class="note-section"><h2><span>04</span> 教學案例</h2><h3>$example_title</h3><p>$example_text</p><div class="table-scroll" tabindex="0" aria-label="教學示例數字表格"><table><caption>教學示例 · 非實測資料</caption><thead><tr>$table_head</tr></thead><tbody>$table_body</tbody></table></div><p class="takeaway"><strong>從表格看到什麼：</strong>$takeaway</p>$tool</section>
+        <section id="limits" class="note-section"><h2><span>05</span> 適用限制</h2><div class="limits"><ul>$limits</ul></div></section>
+        <section id="quiz" class="note-section"><h2><span>06</span> 自我檢查</h2><p>$quiz_question</p><details><summary>展開參考解答</summary><p>$quiz_answer</p></details></section>
+        <section id="sources" class="note-section"><h2><span>07</span> 資料來源</h2><ul class="sources">$sources</ul></section>
+        <a class="secondary-button" href="../../index.html#notes">← 回到筆記目錄</a>
+      </div>
+    </div>
+  </article>
+</main>
