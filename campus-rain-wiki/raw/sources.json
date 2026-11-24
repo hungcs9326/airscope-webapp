@@ -1,0 +1,75 @@
+[
+  {
+    "id": "S01",
+    "title": "Rainfall Calculator, Metric Units",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://water.usgs.gov/edu/activity-howmuchrain-meters.php",
+    "accessed": "2026-11-24",
+    "retrieval": "公開原頁 HTTP 200；核對 HTML 的表單結果欄位。",
+    "excerpts": [
+      {"id": "A", "locator": "計算器結果區／雨深欄", "quote": "Rainfall (millimeters)"},
+      {"id": "B", "locator": "計算器結果區／總體積欄", "quote": "Total liters"},
+      {"id": "C", "locator": "Activity Description／介紹文字", "quote": "gallons of water fell from the sky"}
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "Infiltration and the Water Cycle",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+    "accessed": "2026-11-24",
+    "retrieval": "執行環境直接請求 403；改讀同一官方網址的網頁文字並核對段落。",
+    "excerpts": [
+      {"id": "A", "locator": "Groundwater begins as precipitation／淺土層段落", "quote": "Some water that infiltrates will remain in the shallow soil layer"},
+      {"id": "B", "locator": "Factors affecting infiltration／Soil saturation", "quote": "soil already saturated from previous rainfall can't absorb much more"}
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "Surface Runoff and the Water Cycle",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle",
+    "accessed": "2026-11-24",
+    "retrieval": "執行環境直接請求 403；改讀同一官方網址的網頁文字並核對段落。",
+    "excerpts": [
+      {"id": "A", "locator": "Surface runoff is precipitation that runs off the landscape／順坡流段落", "quote": "When rain hits saturated or impervious ground, it begins to flow overland downhill."},
+      {"id": "B", "locator": "同節／時間、地域及影響因子段落", "quote": "surface runoff varies according to time and geography"}
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "Nonpoint Source: Urban Areas",
+    "publisher": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/nps/nonpoint-source-urban-areas",
+    "accessed": "2026-11-24",
+    "retrieval": "公開 EPA 原文／Introduction。",
+    "excerpts": [
+      {"id": "A", "locator": "Introduction／都市地表覆蓋", "quote": "buildings, pavement and compacted landscapes"},
+      {"id": "B", "locator": "Introduction／逕流影響", "quote": "increases the volume and velocity of stormwater runoff"}
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "Types of Green Infrastructure",
+    "publisher": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/green-infrastructure/types-green-infrastructure",
+    "accessed": "2026-11-24",
+    "retrieval": "公開原頁 HTTP 200；核對 Bioretention (Rain Gardens) 節。",
+    "excerpts": [
+      {"id": "A", "locator": "Bioretention (Rain Gardens)／雨水暫留", "quote": "temporarily pond when it rains"},
+      {"id": "B", "locator": "同節／下滲與底部排水", "quote": "either soak into the ground or flow through an underdrain"}
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "Storm Water Management Model (SWMM)",
+    "publisher": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm",
+    "accessed": "2026-11-24",
+    "retrieval": "公開原頁 HTTP 200；核對水文與水力功能。",
+    "excerpts": [
+      {"id": "A", "locator": "Accounting for Hydrologic Processes／時空降雨", "quote": "Temporally and spatially varied rainfall (precipitation)"},
+      {"id": "B", "locator": "Hydraulic Modeling／流況與地表積水", "quote": "backwater, surcharging, reverse flow, and surface ponding"}
+    ]
+  }
+]
