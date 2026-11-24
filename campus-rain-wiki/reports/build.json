@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "sources_ingested": 6,
+  "evidence_excerpts": 13,
+  "concept_pages": 5,
+  "wiki_claims": 11,
+  "outline_matches": 5,
+  "repair_limit_per_issue": 2,
+  "slides": 8,
+  "cited_claims": 10,
+  "sources_cited_by_slides": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "verified_examples": [
+    {
+      "slide": "volume",
+      "quantity": "rainfall",
+      "depth_mm": 20,
+      "area_m2": 100,
+      "liters": 2000
+    },
+    {
+      "slide": "quiz",
+      "quantity": "rainfall",
+      "depth_mm": 15,
+      "area_m2": 40,
+      "liters": 600
+    }
+  ]
+}

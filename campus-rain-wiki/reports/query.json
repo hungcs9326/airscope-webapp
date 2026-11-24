@@ -1,0 +1,139 @@
+{
+  "queries": [
+    {
+      "query": "雨量 體積",
+      "selected": "K01",
+      "score": 10,
+      "wiki_path": "wiki/concepts/K01.md"
+    },
+    {
+      "query": "入滲 土壤",
+      "selected": "K02",
+      "score": 12,
+      "wiki_path": "wiki/concepts/K02.md"
+    },
+    {
+      "query": "逕流 鋪面",
+      "selected": "K03",
+      "score": 13,
+      "wiki_path": "wiki/concepts/K03.md"
+    },
+    {
+      "query": "積水 排水",
+      "selected": "K04",
+      "score": 12,
+      "wiki_path": "wiki/concepts/K04.md"
+    },
+    {
+      "query": "雨水花園 滯留",
+      "selected": "K05",
+      "score": 12,
+      "wiki_path": "wiki/concepts/K05.md"
+    }
+  ],
+  "claims": {
+    "K01.1": {
+      "id": "K01.1",
+      "kind": "source",
+      "text": "累積雨深以 mm 表示。要把落下的雨換算成體積，還需要水平面積。",
+      "evidence": [
+        "S01:A",
+        "S01:B"
+      ]
+    },
+    "K01.2": {
+      "id": "K01.2",
+      "kind": "derived",
+      "text": "1 mm 落在 1 m² 上是 0.001 m³，也就是 1 L。把雨深（mm）乘面積（m²），可求降雨總體積（L）。",
+      "evidence": [
+        "S01:A",
+        "S01:B"
+      ]
+    },
+    "K01.3": {
+      "id": "K01.3",
+      "kind": "derived",
+      "text": "單靠雨深與面積，不能求出多少水下滲、流走或積在地表。",
+      "evidence": [
+        "S01:B",
+        "S02:A",
+        "S03:A",
+        "S06:B"
+      ]
+    },
+    "K02.1": {
+      "id": "K02.1",
+      "kind": "source",
+      "text": "入滲是水由地表進入土壤。有些入滲水會暫留在淺土層。",
+      "evidence": [
+        "S02:A"
+      ]
+    },
+    "K02.2": {
+      "id": "K02.2",
+      "kind": "source",
+      "text": "接近飽和的土壤通常能再容納的水較少，因此草地也可能產生逕流。",
+      "evidence": [
+        "S02:B",
+        "S03:A"
+      ]
+    },
+    "K03.1": {
+      "id": "K03.1",
+      "kind": "source",
+      "text": "地表逕流是沿地面流動的水。地面飽和或不易透水時，雨水容易沿坡往低處流。",
+      "evidence": [
+        "S03:A"
+      ]
+    },
+    "K03.2": {
+      "id": "K03.2",
+      "kind": "source",
+      "text": "鋪面與夯實地表通常減少下滲，可能增加逕流；實際情況仍受雨況與地形影響。",
+      "evidence": [
+        "S04:A",
+        "S04:B",
+        "S03:B"
+      ]
+    },
+    "K04.1": {
+      "id": "K04.1",
+      "kind": "derived",
+      "text": "若一處在一段時間內接到的水，多於排出與下滲等移除量，差額可能暫時積在低處。",
+      "evidence": [
+        "S03:A",
+        "S06:B"
+      ]
+    },
+    "K04.2": {
+      "id": "K04.2",
+      "kind": "derived",
+      "text": "在安全位置記下雨量與時間、地面材質和坡向，再找低點及排水口。把線索一起看，才有辦法提出可能原因。",
+      "evidence": [
+        "S03:B",
+        "S04:A",
+        "S06:A",
+        "S06:B"
+      ]
+    },
+    "K05.1": {
+      "id": "K05.1",
+      "kind": "source",
+      "text": "雨水花園可讓逕流在植栽低區暫留。較工程化的生物滯留設施可讓水下滲，或經底部排水管排出。",
+      "evidence": [
+        "S05:A",
+        "S05:B"
+      ]
+    },
+    "K05.2": {
+      "id": "K05.2",
+      "kind": "derived",
+      "text": "評估設施效果要有雨況、土壤和排水資料。本教學無法估計特定場址能減少多少積水。",
+      "evidence": [
+        "S05:B",
+        "S06:A",
+        "S06:B"
+      ]
+    }
+  }
+}

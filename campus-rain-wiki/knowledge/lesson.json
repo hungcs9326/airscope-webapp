@@ -1,0 +1,23 @@
+{
+  "title": "校園雨後為何積水？",
+  "subtitle": "從雨量、入滲與逕流看懂水的去向",
+  "audience": "水文入門",
+  "minutes": 8,
+  "outline": [
+    {"query":"雨量 體積", "expect":"K01"},
+    {"query":"入滲 土壤", "expect":"K02"},
+    {"query":"逕流 鋪面", "expect":"K03"},
+    {"query":"積水 排水", "expect":"K04"},
+    {"query":"雨水花園 滯留", "expect":"K05"}
+  ],
+  "slides": [
+    {"id":"start", "visual":"cover", "section":"觀察", "title":"校園雨後為何積水？", "lead":"一場雨過後，走道留了一灘水，旁邊的草地卻看不見水。差別可能在哪裡？", "claims":["K03.1","K04.1"]},
+    {"id":"surface", "visual":"surface", "section":"觀察", "title":"同一場雨，兩種地表", "lead":"假設兩塊相鄰地面接到相同雨深。用草地與鋪面來比較水可能走的路。", "claims":["K02.2","K03.2"]},
+    {"id":"volume", "visual":"volume", "section":"換算", "title":"雨深怎麼換成公升？", "lead":"先算落下多少水。想像雨水均勻蓋過整塊地。", "claims":["K01.2","K01.3"], "example":{"quantity":"rainfall","depth_mm":20,"area_m2":100,"liters":2000}},
+    {"id":"soil", "visual":"soil", "section":"機制", "title":"入滲要看土壤狀態", "lead":"昨天也下過雨嗎？雨之前的地面狀態會改變今天的水路。", "claims":["K02.1","K02.2"]},
+    {"id":"ponding", "visual":"ponding", "section":"機制", "title":"水流向哪裡，在哪裡累積？", "lead":"沿坡移動的是逕流，暫時停在低處的是積水。觀察時沿著來水方向往下找。", "claims":["K03.1","K04.1"]},
+    {"id":"garden", "visual":"garden", "section":"應用", "title":"雨水花園怎麼留住水？", "lead":"把水引到適合暫留的地方，再依場地條件安排下滲和排水。", "claims":["K05.1","K05.2"]},
+    {"id":"quiz", "visual":"quiz", "section":"自我檢查", "title":"排水口會收到多少水？", "lead":"假設在 40 m² 的地上均勻下了 15 mm，可以求出什麼？", "claims":["K01.2","K01.3"], "example":{"quantity":"rainfall","depth_mm":15,"area_m2":40,"liters":600}},
+    {"id":"survey", "visual":"survey", "section":"回到校園", "title":"雨後觀察的三個線索", "lead":"下次看到積水，可以記下這三項，再用它們比較不同位置。", "claims":["K04.2","K01.3"]}
+  ]
+}

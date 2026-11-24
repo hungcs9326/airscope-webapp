@@ -1,0 +1,34 @@
+{
+  "kind": "有意在複本引入錯誤的回歸試跑，非真實來源失敗次數。",
+  "cases": [
+    {
+      "case": "只給網址，沒有原文",
+      "status": "rejected",
+      "gate": "匯入證據檢查",
+      "return_to": "取得來源／證據卡",
+      "reason": "S02 沒有原文片段，不能只匯入網址"
+    },
+    {
+      "case": "大綱缺少雨水花園",
+      "status": "rejected",
+      "gate": "大綱覆蓋檢查",
+      "return_to": "Wiki 查詢／大綱",
+      "reason": "大綱漏掉概念：K05"
+    },
+    {
+      "case": "把 2,000 L 標成逕流",
+      "status": "rejected",
+      "gate": "逐頁稿檢查",
+      "return_to": "該頁逐頁稿",
+      "reason": "volume：面積×雨深只能標為降雨總體積"
+    },
+    {
+      "case": "15 × 40 寫成 60 L",
+      "status": "rejected",
+      "gate": "逐頁稿檢查",
+      "return_to": "該頁逐頁稿",
+      "reason": "quiz：例題數值未通過 mm × m² = L 核算"
+    }
+  ],
+  "original_lesson_recheck": "pass"
+}

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="校園坡面示意，雨落在屋頂和草地，水沿不透水鋪面向低處移動，有些水滲入土壤">
+  <defs>
+    <pattern id="papergrid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="#d8e3df"/></pattern>
+    <marker id="flow-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#327b9c"/></marker>
+  </defs>
+  <rect width="700" height="460" rx="4" fill="#eaf1e9"/><rect width="700" height="460" rx="4" fill="url(#papergrid)"/>
+  <path d="M34 305c112 0 168-83 283-70s127 78 220 84c63 4 92-12 129-12v115H34z" fill="#cfdbc1"/>
+  <path d="M34 321c115 3 164-60 279-55 96 5 120 64 222 77 42 5 96-8 131-6v85H34z" fill="#d6cbbb"/>
+  <path d="M34 369c105 0 158-62 282-45 99 14 133 53 220 60 65 5 92-7 130-6m-632 25c105 0 168-55 284-46 94 7 136 55 217 62" fill="none" stroke="#a69887" stroke-width="1.5"/>
+  <path d="M34 305c112 0 168-83 283-70s127 78 220 84c63 4 92-12 129-12" fill="none" stroke="#426b60" stroke-width="4"/>
+  <path d="M311 234c105 12 122 72 220 84l-2 14c-93-7-121-67-222-82z" fill="#838e89" stroke="#516a62" stroke-width="2"/>
+  <path d="M118 275v-54l67-47 77 47v25" fill="#f8f2d7" stroke="#234b45" stroke-width="2.5"/>
+  <path d="m103 224 80-58 92 53-9 11-83-47-71 51z" fill="#c28760" stroke="#234b45" stroke-width="2.5"/>
+  <path d="M137 260v-26h29v16m47-26h29v16h-29z" fill="#b1c2b2" stroke="#234b45" stroke-width="2"/>
+  <path d="M152 117c-21 0-20-28 3-32 6-1 10 1 16 4 5-23 33-29 52-12 17-18 47-11 54 8 22-9 48 3 46 18-2 10-11 14-24 14z" fill="#fcfff9" stroke="#759995" stroke-width="2"/>
+  <g stroke="#327b9c" stroke-width="2.5" fill="none" marker-end="url(#flow-tip)" stroke-linecap="round"><path d="m128 129-19 69m122-67-11 34m60-34-20 62m61-61-27 97" stroke-dasharray="7 7"/><path d="M330 232c55 8 84 40 130 63"/><path d="M78 316v64m224-82v52" stroke-dasharray="6 6"/></g>
+  <g fill="#3c819e"><path d="M488 319q62 25 125-4-1 30-59 26-44-2-66-22z" opacity=".7"/><path d="M533 325h52" stroke="#eef5f2" stroke-width="1.8" stroke-dasharray="7 5"/></g>
+  <g fill="#466f5d" stroke="#466f5d" stroke-width="1.6"><path d="M76 299v-31m0 9-10-10m10 18 12-12m474 39v-32m0 14-12-10m12 5 12-13m32 31v-27m0 14-8-9m8 3 9-10" fill="none"/><circle cx="76" cy="267" r="3"/><circle cx="562" cy="279" r="3"/></g>
+  <g fill="#1b4a45" font-family="system-ui,sans-serif" font-size="22" font-weight="700"><text x="89" y="63">降雨</text><text x="365" y="223">逕流</text><text x="87" y="352">入滲</text><text x="562" y="367">積水</text></g>
+  <path d="M524 57h116m-116-5v10m58-10v10m58-10v10" stroke="#738e82"/><text x="524" y="83" fill="#45675c" font-family="monospace" font-size="12" letter-spacing="2">SCHEMATIC</text>
+</svg>
