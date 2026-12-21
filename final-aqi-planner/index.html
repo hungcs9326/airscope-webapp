@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="AirScope 校園活動空品排程：辨識活動句子，比較兩個時段的 AQI，下載可追溯的行程卡。">
+<title>AirScope｜校園活動空品排程</title>
+<style>:root{--ink:#142e36;--muted:#526c71;--green:#176652;--deep:#102d33;--line:#d9e5e2;--paper:#f2f7f6;--white:#fff;--accent:#e2f5ed;--warm:#edb86c;--font:system-ui,"Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.48;font-size:16px}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--green);text-underline-offset:.23em}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #249c8a;outline-offset:3px}[hidden]{display:none!important}
+.wrap{width:min(1300px,calc(100% - 72px));margin-inline:auto}.skip{position:absolute;left:1em;top:-6em;background:#fff;padding:.65em;z-index:10}.skip:focus{top:.5em}
+.mast{background:#fff;border-bottom:1px solid var(--line)}.mast-inner{height:63px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.35rem;letter-spacing:-.045em;font-weight:830;display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--ink)}.mark{display:grid;place-items:center;border-radius:8px;background:#dff3e9;color:var(--green);width:38px;height:38px}.mark svg{width:25px;height:25px}.explainer{font-size:.906rem;font-weight:650;text-decoration:none}.explainer:hover{text-decoration:underline}
+.hero{background:var(--deep);position:relative;overflow:hidden;border-radius:22px;color:#f1fbf8;min-height:204px;margin-top:24px;margin-bottom:20px;padding:30px 38px;display:flex;align-items:center;justify-content:space-between;gap:28px}.hero-copy{position:relative;z-index:1}.eyebrow{font-size:.77rem;color:#a7e4d2;letter-spacing:.18em;font-weight:750;margin:0 0 10px;display:flex;align-items:center;gap:10px}.eyebrow span{width:17px;height:2px;background:#a7e4d2;display:inline-block}.hero h1{font-size:clamp(2.05rem,4vw,3.75rem);line-height:1.13;margin:0 0 14px;letter-spacing:.035em}.mobile-break{display:none}.intro{margin:0;color:#c5dfda;max-width:39.5rem;font-size:1.035rem}.hero-art{width:36%;flex:none;max-height:170px}.hero-art text{font:600 13px var(--font)}
+.workspace{display:grid;grid-template-columns:minmax(340px,.91fr) minmax(0,1.13fr);gap:20px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 6px 19px #0c394308}.card h2,.method h2{margin:0 0 14px;font-size:1.32rem;letter-spacing:.018em}.section-index{background:#e9f4f0;color:var(--green);width:34px;height:32px;line-height:32px;text-align:center;border-radius:8px;display:inline-block;font-size:.85rem;font-weight:780;vertical-align:2px;margin-right:5px;font-variant-numeric:tabular-nums}
+.samples{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 15px}.samples span{font-size:.84rem;color:var(--muted);font-weight:650;margin-right:4px}.samples button,.actions button,.actions a{border:1px solid #c4d9d4;background:#fff;border-radius:7px;padding:6px 11px;font-size:.875rem;color:var(--green);font-weight:700;text-decoration:none}.samples button:hover,.samples button[aria-pressed="true"],.actions button:hover,.actions a:hover{background:#e1f3ec;border-color:#84b1a2}
+form label,legend{display:block;font-weight:700;margin:0 0 5px;font-size:.91rem}.form-pair{display:grid;grid-template-columns:1fr 1fr;gap:9px}.form-mode,#manual-fields{margin-top:11px}.muted{color:var(--muted);font-weight:500;font-size:.78rem;margin-left:5px}input,select,textarea{color:var(--ink);min-width:0;width:100%;border:1px solid #cbdad8;border-radius:8px;background:#fbfdfc;padding:7px 10px;min-height:39px}textarea{resize:vertical;min-height:61px;display:block}input::placeholder,textarea::placeholder{color:#657e7f}
+fieldset{padding:0;border:0;margin:12px 0;min-width:0}.time-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.time-grid legend{width:100%;padding:0;margin:0 0 5px}.time-fields{padding:9px 10px;background:#f3f7f6;border-radius:9px}.time-fields input{margin-bottom:6px}.time-fields input:last-child{margin-bottom:0}.letter{display:inline-grid;place-items:center;width:22px;height:22px;background:#f2e5cd;color:#674a14;border-radius:5px;margin-right:4px;font:750 .86rem var(--font)}.letter.alt{background:#d8eee5;color:#165743}
+.primary{width:100%;font-weight:750;background:#12644f;color:#fff;padding:10px 16px;border:0;border-radius:8px;min-height:42px}.primary:hover{background:#0b5140}.form-card [aria-invalid="true"]{border-color:#ae5237;box-shadow:0 0 0 1px #ae5237}#form-alert{font-size:.91rem;background:#fcf1e9;color:#833a23;border:1px solid #efd3c3;border-radius:8px;margin:0 0 9px;padding:7px 10px}
+.result{min-height:485px}.empty{min-height:391px;display:grid;align-content:center;justify-items:center;text-align:center;background:#f3f8f7;border:1px dashed #c8dbd6;border-radius:12px;padding:32px}.empty h3{margin:12px 0 5px;font-size:1.35rem}.empty p{margin:0;color:var(--muted);max-width:27rem}.empty-icon{font-size:.93rem;font-weight:850;letter-spacing:.09em;color:var(--green);background:#dcefe7;border-radius:8px;padding:9px 12px}
+.source-line{display:flex;flex-wrap:wrap;gap:7px 8px;align-items:center;font-size:.87rem;color:var(--muted);margin:0 0 9px}.tag{padding:3px 8px;border-radius:5px;font-size:.81rem;font-weight:730;display:inline-block}.tag.demo{background:#ffedd1;color:#664b1b}.tag.manual{background:#e3f1fc;color:#244f70}.tag-match{background:#e0f2eb;color:#176048}
+.summary{border-radius:12px;background:#eef7f3;border:1px solid #d5e9df;padding:13px 15px;margin-bottom:10px}.summary h3{font-size:1.31rem;margin:0 0 5px}.summary p{margin:0;font-size:.93rem;color:#315954}.profile{display:flex;align-items:center;flex-wrap:wrap;gap:5px 8px;margin-bottom:10px;font-size:.89rem;color:var(--muted)}.profile b{color:var(--ink)}
+.plot{display:grid;gap:8px;margin:0 0 11px}.bar-line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}.plot-label{display:flex;align-items:center;gap:5px;font-size:.87rem;min-width:0;overflow-wrap:anywhere}.plot-stat{font-size:.82rem;color:var(--muted);text-align:right}.plot-stat strong{font-size:1.02rem;color:var(--ink);margin-right:.34rem;font-variant-numeric:tabular-nums}.track{grid-column:1/-1;height:8px;background:#e8efed;border-radius:8px;overflow:hidden}.bar{height:100%;background:var(--bar);border-radius:8px}.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:.75rem}
+.good{--bar:#31866a}.fair{--bar:#c49a35}.orange{--bar:#c57039}.red{--bar:#b84f41}.purple{--bar:#795991}.maroon{--bar:#892c4d}.action-note{margin:0 0 11px;padding-left:9px;border-left:3px solid #7aa99b;color:#315d54;font-size:.9rem}.actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.actions button{min-height:36px}.copy-status{font-size:.82rem;color:var(--green);margin:0}.card-text{font-size:.85rem;margin-top:8px}.card-text summary{cursor:pointer;color:var(--green);font-weight:670}.card-text textarea{margin-top:7px;min-height:112px}
+.method{margin:20px 0 0;background:#e7f1ee;border-radius:16px;padding:19px 23px}.method h2{font-size:1.15rem}.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}.method p{margin:.35em 0 0;font-size:.92rem;color:#3f5e5b}footer{display:flex;gap:11px;align-items:center;color:var(--muted);font-size:.84rem;padding:17px 0 21px}.footer-end{margin-left:auto}
+@media(max-width:890px){.wrap{width:calc(100% - 40px)}.hero{padding:26px}.workspace{gap:12px;grid-template-columns:minmax(275px,1fr) minmax(0,1fr)}.card{padding:17px}.hero-art{width:30%}}
+@media(max-width:700px){.wrap{width:calc(100% - 28px)}.mast-inner{height:53px}.hero{min-height:185px;margin:14px 0 14px;padding:22px 20px}.hero-art{position:absolute;right:-65px;bottom:10px;width:230px;opacity:.24}.hero-copy{max-width:100%}.intro{max-width:28rem}.workspace,.method-grid{grid-template-columns:1fr}.method-grid{gap:13px}.result{min-height:0}.empty{min-height:205px}.card h2{font-size:1.18rem}.method{padding:17px}.plot-label,.plot-stat{font-size:.78rem}}
+@media(max-width:345px){.mobile-break{display:inline}.time-fields{padding:8px}.samples button{padding:6px 7px}footer span:not(.footer-end){display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#planner">跳到排程表單</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top" aria-label="AirScope 首頁"><span class="mark" aria-hidden="true"><svg viewBox="0 0 30 30" fill="none"><path d="M5 11h14a4 4 0 1 0-4-4M5 16h20M5 21h12a4 4 0 1 1-4 4" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></span>AirScope</a>
+    <a href="#method" class="explainer">如何比較</a>
+  </div>
+</header>
+<main id="top" class="wrap">
+  <section class="hero" aria-labelledby="main-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> CAMPUS AIR PLANNER</p>
+      <h1 id="main-title">校園活動<br class="mobile-break">空品排程</h1>
+      <p class="intro">要練球、採樣，還是走路上課？比較兩個時段的 AQI，整理一張可以分享的行程卡。</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 380 170" aria-hidden="true"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#73BBA9" stroke-opacity=".23"/></pattern></defs><rect x="22" y="0" width="358" height="170" fill="url(#grid)"/><path d="M26 124C84 124 99 49 157 57s54 61 105 40 58-38 101-42M26 152C91 152 107 86 161 89s56 60 107 33 61-34 95-35M26 96C79 94 100 27 157 27s66 53 102 42 66-46 104-42" stroke="#79DEC3" stroke-width="1.4" fill="none"/><path d="M156 20v139m107-139v139" stroke="#C4EBDD" stroke-opacity=".55" stroke-dasharray="3 5"/><circle cx="156" cy="57" r="7" fill="#E5B969"/><circle cx="263" cy="97" r="7" fill="#98E2CB"/><text x="141" y="46" fill="#FCF4D7">A</text><text x="273" y="90" fill="#C8F3E4">B</text></svg>
+  </section>
+  <div class="workspace" id="planner">
+    <section class="card form-card" aria-labelledby="form-title">
+      <h2 id="form-title"><span class="section-index">01</span> 設定比較條件</h2>
+      <div class="samples" aria-label="載入示例">
+        <span>試用情境</span>
+        <button type="button" data-sample="sport">球隊練習</button>
+        <button type="button" data-sample="field">環境採樣</button>
+        <button type="button" data-sample="tie">模糊描述</button>
+      </div>
+      <form id="input-form" novalidate>
+        <label for="activity">活動描述</label>
+        <textarea id="activity" rows="2" maxlength="100" placeholder="例如：傍晚要在操場練跑"></textarea>
+        <div class="form-pair form-mode">
+          <div><label for="activity-type">活動類型</label>
+            <select id="activity-type"><option value="">由模型判讀</option><option value="sport">戶外運動</option><option value="field">戶外觀測</option><option value="commute">校園移動</option></select></div>
+          <div><label for="data-mode">數值來源</label>
+            <select id="data-mode"><option value="demo">示例資料</option><option value="manual">自填資料</option></select></div>
+        </div>
+        <div id="manual-fields" hidden>
+          <label for="source">測站與資料口徑</label>
+          <input id="source" maxlength="72" placeholder="例如：某測站，同一來源的歷史小時 AQI">
+        </div>
+        <fieldset class="time-grid">
+          <legend>同站、同口徑，填入兩個時段</legend>
+          <div class="time-pair">
+          <div class="time-fields">
+            <label for="time-a"><span class="letter">A</span> 時段</label>
+            <input id="time-a" maxlength="28" placeholder="週三 16:00">
+            <label for="aqi-a">AQI <span class="muted">0–500</span></label>
+            <input id="aqi-a" inputmode="numeric" maxlength="8" placeholder="118">
+          </div>
+          <div class="time-fields">
+            <label for="time-b"><span class="letter alt">B</span> 時段</label>
+            <input id="time-b" maxlength="28" placeholder="週四 17:00">
+            <label for="aqi-b">AQI <span class="muted">0–500</span></label>
+            <input id="aqi-b" inputmode="numeric" maxlength="8" placeholder="64">
+          </div>
+          </div>
+        </fieldset>
+        <p id="form-alert" role="alert" hidden></p>
+        <button class="primary" id="run" type="submit">比較並產生行程卡</button>
+      </form>
+    </section>
+    <section class="card result" id="result" aria-labelledby="result-title" aria-live="polite">
+      <h2 id="result-title"><span class="section-index">02</span> 時段比較</h2>
+      <div id="result-content">
+        <div class="empty"><span class="empty-icon" aria-hidden="true">A / B</span><h3>從兩個時段開始</h3><p>選一個示例，或填入同一測站的兩筆 AQI。結果會列出活動類型、兩筆數值、分級及比較理由。</p></div>
+      </div>
+    </section>
+  </div>
+  <section class="method" id="method" tabindex="-1">
+    <h2>如何比較</h2>
+    <div class="method-grid">
+      <div><strong>活動類型</strong><p>瀏覽器內的小型文字模型會判讀活動類型。線索不夠時，可直接選類型。</p></div>
+      <div><strong>數值與來源</strong><p>比較你選的兩筆 AQI，並依<a href="https://airtw.moenv.gov.tw/CHT/Information/Standard/AirQualityIndicatorNew.aspx" target="_blank" rel="noopener">環境部 AQI 分級表</a>標示等級。示例為模擬值，自填資料不會傳到伺服器。</p></div>
+      <div><strong>排程的限制</strong><p>AQI 較低只代表數值較低。要決定活動安排，請另查當日官方資訊與校方規定。</p></div>
+    </div>
+  </section>
+  <footer><b>AirScope</b><span>校園活動空品排程</span><span class="footer-end">教學原型 / v1.0</span></footer>
+</main>
+<script>'use strict';
+// Browser-local text model. Vocabulary is learned from the labelled examples,
+// and the AQI comparison never uses a classifier score.
+(function (target) {
+  const PROFILES = {
+    sport: { name: '戶外運動', note: '和隊友確認可替換的時段，並核對校方場地公告。' },
+    field: { name: '戶外觀測', note: '與組員確認測點順序、集合時間，以及可改期的備案。' },
+    commute: { name: '校園移動', note: '先確認到課或接駁時間，再查是否能調整出發時段。' }
+  };
+  const labels = Object.keys(PROFILES);
+  const TRAIN = {
+    sport: [
+      '下午要去操場跑步','體育課測八百公尺','籃球社戶外練球','操場練接力','同學約在球場打籃球',
+      '下午在田徑場練跑','排球隊進行校外比賽','足球社球場訓練','打棒球練傳接','校隊晨跑',
+      '球隊要練投籃','到操場練田徑','社團安排戶外球類競賽','體育課慢跑兩圈',
+      '下課一起打排球','參加校園路跑','傍晚在戶外跳繩','進行短跑衝刺練習'
+    ],
+    field: [
+      '和同學到戶外採集水樣','到校園測站做環境監測','環工課的戶外採樣','記錄校園雨後水窪','小組調查地面積水',
+      '帶儀器量測空氣品質','到指定測點量測並記錄','觀察屋頂排水','到池塘採水給實驗課',
+      '環境調查記錄植物與土壤','戶外量測細懸浮微粒','小組觀測雨水花園','沿河做水質調查',
+      '帶探頭到河邊取水樣','在兩個測點記錄讀值','到校園觀測植栽','蒐集校園的氣象測值','到採樣位置布置儀器'
+    ],
+    commute: [
+      '走路去教室上課','到校門搭公車回家','通勤要從車站走到學校','騎單車到校門','趕去教學大樓上課',
+      '走到圖書館借書','搭接駁車去另一個校區','從宿舍步行去教室','去停車場牽車','走穿越校園到公車站',
+      '上課前步行穿過操場','早上騎腳踏車上學','搭公車通勤快來不及','放學走路去車站',
+      '到校門口等接駁車','放學走到宿舍','安排通勤移動路線','騎車從宿舍到系館'
+    ]
+  };
+  function ngrams(text) {
+    const out = new Set();
+    const parts = String(text ?? '').normalize('NFKC').toLowerCase().match(/[\p{L}]+/gu) ?? [];
+    for (const part of parts) {
+      const chars = Array.from(part);
+      for (let n = 2; n <= 3; n++) for (let i = 0; i <= chars.length - n; i++) out.add(chars.slice(i, i + n).join(''));
+    }
+    return [...out];
+  }
+  function train() {
+    const vocab = new Set();
+    const byClass = Object.fromEntries(labels.map(k => [k, { counts: new Map(), total: 0 }]));
+    for (const k of labels) {
+      for (const example of TRAIN[k]) {
+        for (const gram of ngrams(example)) {
+          const row = byClass[k];
+          vocab.add(gram);
+          row.counts.set(gram, (row.counts.get(gram) ?? 0) + 1);
+          row.total++;
+        }
+      }
+    }
+    return { vocab, byClass };
+  }
+  const model = train();
+  function likelihood(k, gram) {
+    const row = model.byClass[k];
+    return Math.log(((row.counts.get(gram) ?? 0) + 1) / (row.total + model.vocab.size));
+  }
+  function classify(text, { abstain = true } = {}) {
+    const known = ngrams(text).filter(gram => model.vocab.has(gram));
+    const ranking = labels.map(id => ({
+      id, score: Math.log(1 / labels.length) + known.reduce((sum, g) => sum + likelihood(id, g), 0),
+    })).sort((a, b) => b.score - a.score);
+    const winner = ranking[0].id;
+    const margin = ranking[0].score - ranking[1].score;
+    const ready = !abstain || (known.length >= 2 && margin >= 0.85);
+    const features = known.map(g => ({
+      g, strength: likelihood(winner, g) - Math.max(...labels.filter(k => k !== winner).map(k => likelihood(k, g)))
+    })).filter(x => x.strength > 0.12).sort((a, b) => b.strength - a.strength);
+    const hints = [];
+    for (const { g } of features) {
+      if (!hints.some(other => other.includes(g) || g.includes(other))) hints.push(g);
+      if (hints.length === 3) break;
+    }
+    return { label: ready ? winner : null, known: known.length, margin, hints };
+  }
+  const BANDS = [
+    [50, '良好', 'good'], [100, '普通', 'fair'], [150, '對敏感族群不健康', 'orange'],
+    [200, '對所有族群不健康', 'red'], [300, '非常不健康', 'purple'], [500, '危害', 'maroon']
+  ];
+  function aqi(raw) {
+    const s = String(raw ?? '').normalize('NFKC').trim();
+    if (!/^\d{1,3}$/.test(s) || Number(s) > 500) throw new Error('AQI 請填 0 到 500 的整數。');
+    return Number(s);
+  }
+  function band(raw) {
+    const [limit, label, tone] = BANDS.find(([limit]) => aqi(raw) <= limit);
+    return { limit, label, tone };
+  }
+  function compare({ timeA, timeB, aqiA, aqiB }) {
+    const aTime = String(timeA ?? '').trim(), bTime = String(timeB ?? '').trim();
+    if (!aTime || !bTime) throw new Error('請填寫 A 和 B 的時段。');
+    if (aTime.normalize('NFKC').toLowerCase().replace(/\s/g, '') === bTime.normalize('NFKC').toLowerCase().replace(/\s/g, '')) {
+      throw new Error('請填入兩個不同的時段。');
+    }
+    const a = aqi(aqiA), b = aqi(aqiB);
+    return { a: { time: aTime, value: a, ...band(a) }, b: { time: bTime, value: b, ...band(b) },
+      difference: Math.abs(a - b), lower: a === b ? null : (a < b ? 'A' : 'B'),
+      scale: Math.max(150, Math.ceil(Math.max(a, b) / 50) * 50) };
+  }
+  const out = { PROFILES, TRAIN, ngrams, classify, aqi, band, compare };
+  if (typeof module === 'object' && module.exports) module.exports = out;
+  else target.AirScope = out;
+})(globalThis);
+</script>
+<script>'use strict';
+(function () {
+  const m = window.AirScope;
+  const by = id => document.getElementById(id);
+  const form = by('input-form'), stage = by('result-content'), alert = by('form-alert');
+  const fields = {
+    activity: by('activity'), type: by('activity-type'), mode: by('data-mode'), source: by('source'),
+    timeA: by('time-a'), timeB: by('time-b'), aqiA: by('aqi-a'), aqiB: by('aqi-b')
+  };
+  const initial = stage.innerHTML;
+  const caps = {
+    sport: ['我要在操場練跑', '週三 16:00', '週四 17:00', 118, 64],
+    field: ['分組到河邊採集水樣', '上午 09:00', '下午 14:00', 44, 81],
+    tie: ['照原計畫', '上午 08:00', '上午 09:00', 88, 88]
+  };
+  let currentSample = null, pending = false;
+  function val(k) { return fields[k].value.trim(); }
+  function el(tag, css, t) {
+    const node = document.createElement(tag);
+    if (css) node.className = css;
+    if (t !== undefined) node.textContent = t;
+    return node;
+  }
+  function wipeAlert() {
+    alert.hidden = true; alert.textContent = '';
+    for (const f of Object.values(fields)) f.removeAttribute('aria-invalid');
+  }
+  function invalidate(message, key) {
+    alert.textContent = message; alert.hidden = false;
+    if (key) { fields[key].setAttribute('aria-invalid', 'true'); fields[key].focus(); }
+  }
+  function waiting(title, copy) {
+    const box = el('div', 'empty');
+    box.append(el('span', 'empty-icon', 'A / B'), el('h3','',title), el('p','',copy));
+    stage.replaceChildren(box);
+  }
+  function markSample(name) {
+    currentSample = name;
+    for (const b of document.querySelectorAll('[data-sample]')) b.setAttribute('aria-pressed', String(b.dataset.sample === name));
+  }
+  function loadSample(name) {
+    ['activity','timeA','timeB','aqiA','aqiB'].forEach((key,i) => { fields[key].value = caps[name][i]; });
+    fields.type.value = '';
+    fields.mode.value = 'demo';
+    fields.source.value = '';
+    by('manual-fields').hidden = true;
+    markSample(name); wipeAlert(); pending = true;
+    waiting('示例已載入', '按「比較並產生行程卡」，查看這兩筆示例的比較結果。');
+  }
+  for (const b of document.querySelectorAll('[data-sample]')) {
+    b.setAttribute('aria-pressed','false');
+    b.addEventListener('click', () => loadSample(b.dataset.sample));
+  }
+  form.addEventListener('input', ev => {
+    wipeAlert();
+    by('manual-fields').hidden = val('mode') !== 'manual';
+    if (ev.target !== fields.type) markSample(null);
+    if (!pending || ev.target === fields.type) waiting('條件已更新', '再按一次比較，依新條件產生行程卡。');
+    pending = true;
+  });
+  function render(c, label, predicted) {
+    const profile = m.PROFILES[label];
+    const isDemo = val('mode') === 'demo';
+    const source = isDemo ? '模擬同站數值' : val('source');
+    const sourceTag = isDemo ? '示例，非即時' : '自填，未驗證';
+    const readout = c.lower ? `時段 ${c.lower} 的 AQI 較低` : '兩個時段的 AQI 相同';
+    const details = c.lower
+      ? `A 為 ${c.a.value}、B 為 ${c.b.value}，相差 ${c.difference}。請再確認活動條件與官方資訊。`
+      : `A、B 都是 ${c.a.value}。AQI 無法分出優先順序，可另外比較場地或時間。`;
+    const sourceLine = el('div','source-line');
+    sourceLine.append(el('span',`tag ${isDemo ? 'demo' : 'manual'}`,sourceTag),el('span','',source));
+    const sum = el('div','summary');
+    sum.append(el('h3','',readout),el('p','',details));
+    const profileLine = el('div','profile');
+    profileLine.append(el('span','tag tag-match',val('type') ? '手動指定' : '模型判讀'),el('b','',profile.name));
+    if (!val('type') && predicted.hints.length) profileLine.append(el('span','',`文字線索：${predicted.hints.join('、')}`));
+    const plot = el('div','plot');
+    for (const [key,item] of [['A',c.a],['B',c.b]]) {
+      const row = el('div','bar-line');
+      const title = el('div','plot-label');
+      title.append(el('span',`letter${key==='B' ? ' alt' : ''}`,key),el('span','',item.time));
+      const stat = el('div','plot-stat');
+      stat.append(el('strong','',item.value),el('span','',item.label));
+      const track = el('div','track'); track.setAttribute('aria-hidden','true');
+      const bar = el('div',`bar ${item.tone}`);
+      bar.style.width = `${100 * item.value / c.scale}%`;
+      track.append(bar);row.append(title,stat,track);plot.append(row);
+    }
+    const axis = el('div','axis');axis.append(el('span','','0'),el('span','',`AQI ${c.scale}`));plot.append(axis);
+    const note = el('p','action-note',profile.note);
+    const text = [
+      'AirScope 校園活動比較卡',`活動：${val('activity')}`,`類型：${profile.name}（${val('type') ? '手動指定' : '模型判讀'}）`,
+      `資料：${sourceTag}｜${source}`,`A ${c.a.time}：AQI ${c.a.value}（${c.a.label}）`,`B ${c.b.time}：AQI ${c.b.value}（${c.b.label}）`,
+      `比較：${readout}；差值 ${c.difference}。`,`待確認：${profile.note}`,'此卡只比較已輸入數值；正式安排請查當日官方資訊與校方規定。'
+    ].join('\n');
+    const box = el('details','card-text');
+    const area = el('textarea');area.readOnly = true;area.value = text;area.setAttribute('aria-label','行程卡文字');
+    box.append(el('summary','','查看行程卡文字'),area);
+    const actions = el('div','actions');
+    const copy = el('button','','複製行程卡');copy.type = 'button';
+    const download = el('button','','下載文字');download.type = 'button';
+    const status = el('p','copy-status');status.setAttribute('role','status');
+    copy.addEventListener('click', async () => {
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error('not available');
+        await navigator.clipboard.writeText(text);status.textContent = '已複製';
+      } catch {
+        box.open = true;area.focus();area.select();status.textContent = '已選取文字，可按 Ctrl+C 或長按複製';
+      }
+    });
+    download.addEventListener('click', () => {
+      const url = URL.createObjectURL(new Blob(['\uFEFF',text],{ type:'text/plain;charset=utf-8' }));
+      const a = el('a');a.href=url;a.download='airscope-plan.txt';document.body.append(a);a.click();a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);status.textContent='已下載';
+    });
+    actions.append(copy,download,status);
+    stage.replaceChildren(sourceLine,sum,profileLine,plot,note,actions,box);
+    pending = false;
+  }
+  form.addEventListener('submit', e => {
+    e.preventDefault();wipeAlert();
+    const text = val('activity');
+    if (!text) { invalidate('請先輸入一句活動描述。','activity');return; }
+    if (val('mode') === 'manual' && !val('source')) { invalidate('請填測站與資料口徑，讓人能核對數值來源。','source');return; }
+    for (const k of ['aqiA','aqiB']) {
+      try { m.aqi(val(k)); } catch { invalidate(`時段 ${k.slice(-1)}：AQI 請填 0 到 500 的整數。`,k);return; }
+    }
+    let c;
+    try { c=m.compare(Object.fromEntries(['timeA','timeB','aqiA','aqiB'].map(k=>[k,val(k)]))); }
+    catch (error) { invalidate(error.message,!val('timeA')?'timeA':'timeB');return; }
+    const predicted = m.classify(text);
+    const label = val('type') || predicted.label;
+    if (!label) {
+      waiting('先確認活動類型', '這句話缺少足夠線索。請從下拉選單選擇活動類型，或補寫你要做的事。');
+      invalidate('模型無法判讀活動，請手動選類型或補充描述。','type');return;
+    }
+    render(c,label,predicted);
+  });
+  form.addEventListener('reset', () => { stage.innerHTML = initial; wipeAlert(); });
+})();
+</script>
+</body>
+</html>
